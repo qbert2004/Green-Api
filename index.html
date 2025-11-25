@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GREEN-API Тестовое задание</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="left-panel">
+            <h1>GREEN-API Test</h1>
+
+            <div class="api-info">
+                Для работы необходимо получить параметры в личном кабинете
+                <a href="https://console.green-api.com" target="_blank">GREEN-API</a>
+            </div>
+
+            <div class="input-group">
+                <label for="idInstance">idInstance</label>
+                <input type="text" id="idInstance" placeholder="Введите idInstance">
+            </div>
+
+            <div class="input-group">
+                <label for="apiTokenInstance">ApiTokenInstance</label>
+                <input type="text" id="apiTokenInstance" placeholder="Введите ApiTokenInstance">
+            </div>
+
+            <div class="section-divider"></div>
+
+            <button onclick="getSettings()">getSettings</button>
+            <button onclick="getStateInstance()">getStateInstance</button>
+
+            <div class="section-divider"></div>
+
+            <div class="input-group">
+                <label for="phoneNumber">Номер телефона</label>
+                <input type="text" id="phoneNumber" placeholder="77771234567">
+            </div>
+
+            <div class="input-group">
+                <label for="message">Сообщение</label>
+                <textarea id="message" placeholder="Hello World!"></textarea>
+            </div>
+
+            <button onclick="sendMessage()">sendMessage</button>
+
+            <div class="section-divider"></div>
+
+            <div class="input-group">
+                <label for="phoneNumberFile">Номер телефона</label>
+                <input type="text" id="phoneNumberFile" placeholder="77771234567">
+            </div>
+
+            <div class="input-group">
+                <label for="fileUrl">URL файла</label>
+                <input type="url" id="fileUrl" placeholder="https://my-site.com/img/horse.png">
+            </div>
+
+            <button onclick="sendFileByUrl()">sendFileByUrl</button>
+
+            <div class="loading" id="loading">
+                <span class="spinner"></span>
+                Выполняется запрос...
+            </div>
+        </div>
+
+        <div class="right-panel">
+            <div class="response-section">
+                <div class="response-label">Ответ:</div>
+                <textarea id="responseOutput" readonly></textarea>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
